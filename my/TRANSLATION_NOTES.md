@@ -11,6 +11,7 @@
 - **Encoding:** Unicode ပဲ သုံးပါ။ Zawgyi ကို မသုံးရပါဘူး။ မသေချာရင် [myanmar-tools Zawgyi detector](https://github.com/google/myanmar-tools) နဲ့ စစ်ပါ။
 - **Space:** မြန်မာစာကြားထဲမှာပါတဲ့ English စကားလုံး၊ inline code နဲ့ link တွေရဲ့ ရှေ့နဲ့နောက်မှာ space ခြားပါ။ ✅ `skill ကို ဦးစားပေးပါတယ်` ❌ `skillကို ဦးစားပေးပါတယ်`
 - **ဂဏန်း:** စာကြောင်း၊ ဇယား၊ version နဲ့ ရက်စွဲ အားလုံးမှာ ASCII `0-9` ပဲ သုံးပါ။ မြန်မာဂဏန်း (`၀`-`၉`) ကို မသုံးပါနဲ့။
+- **ရက်စွဲ:** စာကြောင်းထဲက ရက်စွဲကို English format အတိုင်း ထားပါ။ ✅ `November 30, 2026 မှာ ဖယ်ရှားပါမယ်` ❌ `2026 ခုနှစ် နိုဝင်ဘာလ 30 ရက်နေ့မှာ ဖယ်ရှားပါမယ်`
 - **List:** Line အစမှာ list marker ကို `1.`၊ `2.` ပဲ သုံးပါ။ `၁.` နဲ့ရေးရင် Markdown က list အဖြစ် မသိပါဘူး။
 - **ZWSP:** Heading ထဲမှာ U+200B (zero-width space) ကို မသုံးပါနဲ့။ မမြင်ရတဲ့ character ဖြစ်လို့ anchor ရေးတဲ့အခါ မှားလွယ်ပါတယ်။ `scripts/check_cross_references.py` ကလည်း ဒီ character ကို ဖယ်ထုတ်ပါတယ်။
 
@@ -109,7 +110,7 @@ Developer တွေ နေ့စဉ် English အတိုင်း ပြေ�
 | argument | argument | |
 | cache | cache | |
 
-ဇယားထဲမှာ မပါတဲ့ term တွေ (matcher, auto mode, plan mode, agent team, headless, status line, output style စတာတွေ) ကိုလည်း English အတိုင်းပဲ ထားပါ။
+ဇယားထဲမှာ မပါတဲ့ term တွေ (matcher, auto mode, plan mode, agent team, headless, status line, output style စတာတွေ) ကိုလည်း English အတိုင်းပဲ ထားပါ။ အောက်က စကားလုံးတွေကိုလည်း English အတိုင်း ထားပါ: conversation, user, alias, error, dialog, picker, diff, effort level, renderer, overlay
 
 ---
 
