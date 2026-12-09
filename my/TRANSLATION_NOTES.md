@@ -116,7 +116,13 @@ Developer တွေ နေ့စဉ် English အတိုင်း ပြေ�
 ## Link နဲ့ anchor
 
 - Link text ကိုပဲ ပြန်ပါ။ Link path ကို မပြောင်းပါနဲ့။
-- `my/` ထဲမှာ မရှိတဲ့ဖိုင် (ဥပမာ `resources/` ထဲက ပုံ) ကို ညွှန်းရင် directory အဆင့်တစ်ဆင့် တိုးလာလို့ `../` ထပ်ထည့်ပါ (`ja/README.md` ပုံစံ)။
+- `my/` ထဲမှာ မရှိသေးတဲ့ဖိုင် (ဥပမာ `resources/` ထဲက ပုံ ဒါမှမဟုတ် ဘာသာမပြန်ရသေးတဲ့ module) ကို ညွှန်းရင် English ဖိုင်ကို ညွှန်းဖို့ `../` တစ်ဆင့် ထပ်ထည့်ပါ (`ja/README.md` ပုံစံ)။
+- Module တစ်ခုကို `my/` ထဲ ဘာသာပြန်ပြီးတဲ့အခါ အဲဒီ module ရဲ့ English ဖိုင်ကို ညွှန်းထားတဲ့ `my/` ထဲက link တွေကို `my/` ဖိုင်ဆီ ပြန်ညွှန်းပါ။ ထပ်ထည့်ခဲ့တဲ့ `../` တစ်ဆင့်ကို ပြန်ဖြုတ်ရုံပါပဲ။ ဥပမာ `03-skills` ကို ဘာသာပြန်ပြီးရင် `my/01-slash-commands/README.md` ထဲက `[Skills](../../03-skills/)` ကို `[Skills](../03-skills/)` လို့ ပြင်ပါ။ ပြင်ရမယ့် link တွေကို ဒီလို ရှာပါ:
+
+```bash
+# ဥပမာ: 03-skills ကို ဘာသာပြန်ပြီးတဲ့အခါ English ဖိုင်ဆီ ညွှန်းနေဆဲ link တွေကို ရှာပါ
+grep -rn '\.\./\.\./03-skills' my/
+```
 - English anchor ကို မပြောင်းပါနဲ့။ မြန်မာ heading ရဲ့ အပေါ်မှာ `<a id>` နဲ့ English anchor ကို ထည့်ပြီး link ထဲမှာလည်း English anchor ကိုပဲ သုံးပါ (`zh/LEARNING-ROADMAP.md` ပုံစံ)။
 
 ```markdown
@@ -212,4 +218,5 @@ git diff <i18n-source-sha> main -- 06-hooks/README.md
 - [ ] Zawgyi မပါပါဘူး
 - [ ] Line အစမှာ `၁.` မပါပါဘူး
 - [ ] i18n-source header ရှိပြီး frontmatter ပါတဲ့ဖိုင်မှာ `---` အောက်မှာ ရှိပါတယ်
+- [ ] ဘာသာပြန်ပြီးသား module ဆီ link တွေက `my/` ဖိုင်ကို ညွှန်းပါတယ်။ Module အသစ်တစ်ခု ဘာသာပြန်ပြီးရင် အဲဒီ module ကို English ဖိုင်ဆီ ညွှန်းနေတဲ့ link တွေကိုလည်း ပြန်ပြင်ပါ။
 - [ ] `python scripts/check_cross_references.py` pass ဖြစ်ပါတယ်
