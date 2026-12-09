@@ -22,7 +22,7 @@ Slash command တွေဆိုတာ interactive session အတွင်းမ
 - **Plugin command တွေ**: Install လုပ်ထားတဲ့ plugin တွေက လာတဲ့ command တွေ (`/frontend-design:frontend-design`)
 - **MCP prompt တွေ**: MCP server တွေက လာတဲ့ command တွေ (`/mcp__github__list_prs`)
 
-> **မှတ်ချက်**: Custom slash command တွေကို skill တွေထဲ ပေါင်းထည့်လိုက်ပါပြီ။ `.claude/commands/` ထဲက file တွေ အလုပ်လုပ်ဆဲပါ၊ ဒါပေမဲ့ အခု အကြံပြုထားတဲ့နည်းက skill (`.claude/skills/`) တွေ ဖြစ်ပါတယ်။ နှစ်မျိုးလုံးက `/command-name` shortcut တွေကို ဖန်တီးပေးပါတယ်။ Reference အပြည့်အစုံအတွက် [Skills Guide](../../03-skills/) ကို ကြည့်ပါ။
+> **မှတ်ချက်**: Custom slash command တွေကို skill တွေထဲ ပေါင်းထည့်လိုက်ပါပြီ။ `.claude/commands/` ထဲက file တွေ အလုပ်လုပ်ဆဲပါ၊ ဒါပေမဲ့ အခု အကြံပြုထားတဲ့နည်းက skill (`.claude/skills/`) တွေ ဖြစ်ပါတယ်။ နှစ်မျိုးလုံးက `/command-name` shortcut တွေကို ဖန်တီးပေးပါတယ်။ Reference အပြည့်အစုံအတွက် [Skills Guide](../03-skills/) ကို ကြည့်ပါ။
 
 <a id="built-in-commands-reference"></a>
 
@@ -117,7 +117,7 @@ Built-in command တွေဆိုတာ အသုံးများတဲ့ �
 | `/upgrade` | ပိုမြင့်တဲ့ plan tier အတွက် upgrade page ကို ဖွင့်ပါတယ် |
 | `/usage` | Canonical usage dashboard (v2.1.118) — plan usage limit၊ rate limit၊ cost နဲ့ နေ့စဉ် session stats တွေကို ပေါင်းပြပါတယ်။ `/cost` နဲ့ `/stats` က သီးခြား tab တွေကို ဖွင့်ပေးတဲ့ typing-shortcut alias တွေ ဖြစ်ပါတယ်။ Max effort၊ workflow တွေ၊ always-on context နဲ့ ကြီးမားတဲ့ tool result တွေအကြောင်း သတိပေးပါတယ် (v2.1.299)။ v2.1.305 ကစပြီး သတိပေးချက်တိုင်းက line တစ်ကြောင်းတည်းနဲ့ ပြင်လို့ရတဲ့ fix ဖြစ်ပြီး `f` ကို နှိပ်ရင် Claude Code လုပ်ပေးနိုင်တဲ့ fix တွေကို apply လုပ်ပါတယ် |
 | `/voice` | Push-to-talk voice dictation ကို အဖွင့်အပိတ်လုပ်ပါတယ် |
-| `/workflows` | Run နေတဲ့ dynamic workflow run တွေနဲ့ ပြီးသွားတဲ့ run တွေကို ကြည့်ပါတယ် (v2.1.154 မှာ ထည့်ခဲ့)။ [Dynamic Workflows](../../09-advanced-features/README.md#dynamic-workflows) ကို ကြည့်ပါ |
+| `/workflows` | Run နေတဲ့ dynamic workflow run တွေနဲ့ ပြီးသွားတဲ့ run တွေကို ကြည့်ပါတယ် (v2.1.154 မှာ ထည့်ခဲ့)။ [Dynamic Workflows](../09-advanced-features/README.md#dynamic-workflows) ကို ကြည့်ပါ |
 
 > **`/cd` ဘာကြောင့် အရေးကြီးလဲ:** အရင်က directory ပြောင်းရင် cache warmth ပျောက်သွားခဲ့ပါတယ် (နောက် turn ကို ပိုနှေးပြီး ပိုကုန်ကျစေပါတယ်)၊ `/cd` ကတော့ ပြောင်းတဲ့အခါ prompt cache ကို ထိန်းထားပေးပါတယ်။
 
@@ -233,7 +233,7 @@ claude /team-onboarding
 
 - မကြာသေးခင်က session တွေမှာ ထပ်ခါထပ်ခါ ပေါ်တဲ့ workflow တွေ
 - အသုံးအများဆုံး run တဲ့ command တွေ
-- ကိုယ်သုံးတဲ့ [MCP server တွေ](../../05-mcp/README.md)
+- ကိုယ်သုံးတဲ့ [MCP server တွေ](../05-mcp/README.md)
 
 **ရနိုင်မှု:** Claude Code v2.1.101 (April 11, 2026) မှာ ထည့်သွင်းခဲ့ပါတယ်။
 
@@ -729,11 +729,11 @@ Deploy the application to production:
 
 ## ဆက်စပ် guide တွေ
 
-- **[Skills](../../03-skills/)** - Skill တွေအတွက် reference အပြည့်အစုံ (auto-invoke လုပ်တဲ့ capability တွေ)
-- **[Memory](../../02-memory/)** - CLAUDE.md နဲ့ persistent context
-- **[Subagents](../../04-subagents/)** - တာဝန်လွှဲပေးထားတဲ့ AI agent တွေ
-- **[Plugins](../../07-plugins/)** - စုစည်းထားတဲ့ command collection တွေ
-- **[Hooks](../../06-hooks/)** - Event-driven automation
+- **[Skills](../03-skills/)** - Skill တွေအတွက် reference အပြည့်အစုံ (auto-invoke လုပ်တဲ့ capability တွေ)
+- **[Memory](../02-memory/)** - CLAUDE.md နဲ့ persistent context
+- **[Subagents](../04-subagents/)** - တာဝန်လွှဲပေးထားတဲ့ AI agent တွေ
+- **[Plugins](../07-plugins/)** - စုစည်းထားတဲ့ command collection တွေ
+- **[Hooks](../06-hooks/)** - Event-driven automation
 
 <a id="additional-resources"></a>
 
