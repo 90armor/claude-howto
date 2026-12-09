@@ -2,7 +2,7 @@
 
 # Burmese Translation Glossary & Style Guide
 
-> **အရေးကြီး:** ဒီစာတမ်းမှာ Claude How To ကို မြန်မာလို ဘာသာပြန်တဲ့အခါ လိုက်နာရမယ့် စည်းမျဉ်းတွေ ပါပါတယ်။ ဘာသာပြန်မစခင် အရင်ဖတ်ပါ။ `?` ပါတဲ့အချက်တွေကို မဆုံးဖြတ်ရသေးပါဘူး။
+> **အရေးကြီး:** ဒီစာတမ်းမှာ Claude How To ကို မြန်မာလို ဘာသာပြန်တဲ့အခါ လိုက်နာရမယ့် စည်းမျဉ်းတွေ ပါပါတယ်။ ဘာသာပြန်မစခင် အရင်ဖတ်ပါ။
 
 ## အခြေခံမူ
 
@@ -127,7 +127,7 @@ Developer တွေ နေ့စဉ် English အတိုင်း ပြေ�
 [Hook အမျိုးအစားတွေ](#hook-types) ကို ကြည့်ပါ။
 ```
 
-> **သတိ:** လက်ရှိ `scripts/check_cross_references.py` က heading ကနေ ထွက်လာတဲ့ anchor ကိုပဲ လက်ခံပြီး `<a id>` ကို မသိပါဘူး။ Checker ကို ပြင်ပြီးမှ in-page link ပါတဲ့ `my/` ဖိုင်တွေ pass ဖြစ်ပါလိမ့်မယ်။
+`scripts/check_cross_references.py` က heading ကနေ ထွက်တဲ့ anchor ရော code block အပြင်ဘက်က `<a id>` ရော နှစ်မျိုးလုံးကို လက်ခံပါတယ်။
 
 ---
 
@@ -202,12 +202,6 @@ git diff <i18n-source-sha> main -- 06-hooks/README.md
 ```
 
 ပြောင်းသွားတဲ့ အပိုင်းကို `my/` ဖိုင်ထဲမှာ ပြန်ဘာသာပြန်ပြီး `i18n-source-sha` နဲ့ `i18n-date` ကို update လုပ်ပါ။ `scripts/sync_translations.py` က အလုပ်မလုပ်လို့ (#283) အားမကိုးပါနဲ့။
-
----
-
-## ဆုံးဖြတ်ရန် ကျန်တာတွေ (?)
-
-- `<a id>` ကို လက်ခံဖို့ `scripts/check_cross_references.py` ကို ပြင်ဖို့
 
 ---
 
