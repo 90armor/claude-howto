@@ -174,3 +174,39 @@ def test_in_page_link_missing_combining_mark_is_reported(
 
     assert check_cross_references.main() == 1
     assert "broken anchor" in capsys.readouterr().out
+
+
+def test_in_page_link_to_explicit_html_id_passes(
+    repo: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    (repo / "README.md").write_text(
+        '<a id="hook-types"></a>\n\n## Hook အမျိုးအစားတွေ\n\n[link](#hook-types)\n',
+        encoding="utf-8",
+    )
+
+    assert check_cross_references.main() == 0
+    assert "broken anchor" not in capsys.readouterr().out
+
+
+def test_in_page_link_to_missing_html_id_is_reported(
+    repo: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    (repo / "README.md").write_text(
+        '<a id="hook-types"></a>\n\n## Hook အမျိုးအစားတွေ\n\n[link](#hook-events)\n',
+        encoding="utf-8",
+    )
+
+    assert check_cross_references.main() == 1
+    assert "broken anchor" in capsys.readouterr().out
+
+
+def test_html_id_inside_code_block_is_not_an_anchor(
+    repo: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    (repo / "README.md").write_text(
+        '# Doc\n\n```markdown\n<a id="hook-types"></a>\n```\n\n[link](#hook-types)\n',
+        encoding="utf-8",
+    )
+
+    assert check_cross_references.main() == 1
+    assert "broken anchor" in capsys.readouterr().out

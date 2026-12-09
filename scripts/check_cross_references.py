@@ -96,11 +96,15 @@ def main() -> int:
             if not resolved.exists():
                 errors.append(f"{file_path}: broken cross-reference → '{link_path}'")
 
-        # In-page anchors must match a real heading
+        # In-page anchors must match a real heading or an explicit <a id="...">
+        # (translations keep English anchors this way above translated headings)
         anchors = re.findall(r"\[[^\]]+\]\(#([^)]+)\)", scannable)
         if anchors:
             headings = re.findall(r"^#{1,6}\s+(.+)$", content, re.MULTILINE)
             valid_anchors = {heading_to_anchor(h) for h in headings}
+            valid_anchors.update(
+                re.findall(r"<a\s+(?:[^>]*\s)?id=[\"']([^\"']+)[\"']", scannable)
+            )
             errors.extend(
                 f"{file_path}: broken anchor → '#{anchor}'"
                 for anchor in anchors
