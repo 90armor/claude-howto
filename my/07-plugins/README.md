@@ -1504,14 +1504,14 @@ claude plugin update plugin-name
 ```
 1. User: /pr-review:review-pr
 
-2. Plugin က run ပါတယ်:
-   ├── pre-review.js hook (UserPromptExpansion) က git repo ကို validate လုပ်ပါတယ်
-   ├── GitHub MCP က PR data ကို fetch လုပ်ပါတယ်
-   ├── security-reviewer subagent က security ကို analyze လုပ်ပါတယ်
-   ├── test-checker subagent က coverage ကို စစ်ဆေးပါတယ်
-   └── performance-analyzer subagent က performance ကို စစ်ပါတယ်
+2. Plugin executes:
+   ├── pre-review.js hook (UserPromptExpansion) validates git repo
+   ├── GitHub MCP fetches PR data
+   ├── security-reviewer subagent analyzes security
+   ├── test-checker subagent verifies coverage
+   └── performance-analyzer subagent checks performance
 
-3. ရလဒ်တွေကို ပေါင်းစပ်ပြီး ပြပါတယ်:
+3. Results synthesized and presented:
    ✅ Security: No critical issues
    ⚠️  Testing: Coverage 65% (recommend 80%+)
    ✅ Performance: No significant impact

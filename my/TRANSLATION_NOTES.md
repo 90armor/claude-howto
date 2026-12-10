@@ -13,6 +13,8 @@
 - **ဂဏန်း:** စာကြောင်း၊ ဇယား၊ version နဲ့ ရက်စွဲ အားလုံးမှာ ASCII `0-9` ပဲ သုံးပါ။ မြန်မာဂဏန်း (`၀`-`၉`) ကို မသုံးပါနဲ့။
 - **ရက်စွဲ:** စာကြောင်းထဲက ရက်စွဲကို English format အတိုင်း ထားပါ။ ✅ `November 30, 2026 မှာ ဖယ်ရှားပါမယ်` ❌ `2026 ခုနှစ် နိုဝင်ဘာလ 30 ရက်နေ့မှာ ဖယ်ရှားပါမယ်`
 - **List:** Line အစမှာ list marker ကို `1.`၊ `2.` ပဲ သုံးပါ။ `၁.` နဲ့ရေးရင် Markdown က list အဖြစ် မသိပါဘူး။
+- **ခြားတဲ့ သင်္ကေတ:** စာကြောင်းထဲက စာရင်းကို ကော်မာအစား `၊` နဲ့ ခြားပါ။ Inline code စာရင်းမှာလည်း ဒီအတိုင်းပါပဲ။ ✅ `` `feat`၊ `fix`၊ `docs` ``
+- **ISO ရက်စွဲ:** Version history လို မှတ်တမ်းထဲက `2025-01-15` ပုံစံ ရက်စွဲကို မပြောင်းပါနဲ့။ English format ပြောင်းတာက စာကြောင်းထဲက ရက်စွဲအတွက်ပဲ ဖြစ်ပါတယ်။
 - **ZWSP:** Heading ထဲမှာ U+200B (zero-width space) ကို မသုံးပါနဲ့။ မမြင်ရတဲ့ character ဖြစ်လို့ anchor ရေးတဲ့အခါ မှားလွယ်ပါတယ်။ `scripts/check_cross_references.py` ကလည်း ဒီ character ကို ဖယ်ထုတ်ပါတယ်။
 
 ---
@@ -32,6 +34,18 @@ English noun အများကိန်းကို `-s` မထည့်ဘဲ 
 
 စာကြောင်းအစမှာ English စကားလုံး လာရင် အကြီးနဲ့ စပါ။ ✅ `Hook တွေဆိုတာ...` ❌ `hook တွေဆိုတာ...`။ Code၊ command နဲ့ path ကတော့ မူရင်းအတိုင်း ထားပါ။
 
+### သတ်မှတ်ထားတဲ့ အသုံးအနှုန်းတွေ
+
+| English | မြန်မာ | မှတ်ချက် |
+|---|---|---|
+| MUST | **မဖြစ်မနေ** | စာလုံးကြီး MUST ကိုပဲ bold ထားပါ။ စာလုံးသေး must ဆိုရင် bold မထားပါနဲ့ |
+| optional | မထည့်လည်း ရပါတယ် | **မဖြစ်မနေ** နဲ့ မရောအောင်ပါ |
+| Step N | အဆင့် N | Heading နဲ့ အဲဒီ heading ကို ညွှန်းတဲ့ နေရာတွေမှာပါ |
+| Example N | နမူနာ N | |
+| Workaround | ဖြေရှင်းနည်း | |
+
+Agent ဖိုင်ရဲ့ body က system prompt ဖြစ်ပါတယ်။ "You are…" ကို "သင်က … ဖြစ်ပါတယ်" လို့ ပြန်ပါ။
+
 ---
 
 ## ဘာသာမပြန်ရတာတွေ
@@ -44,6 +58,12 @@ English noun အများကိန်းကို `-s` မထည့်ဘဲ 
 - Mermaid keyword နဲ့ node ID (`graph`၊ `flowchart`၊ `sequenceDiagram`၊ `participant`၊ `-->`)။ Label ကိုပဲ ပြန်ပါ။
 - Product နာမည်: Claude, Claude Code, Anthropic, MCP, CLAUDE.md, SKILL.md, model နာမည် (Opus, Sonnet, Haiku, Fable), GitHub, VS Code
 - Footer label နဲ့ value အားလုံး ([Footer](#footer) ကို ကြည့်ပါ)
+- Code fence မပါတဲ့ (untagged) အဆင့်ပြ diagram တွေ (`1. ...`၊ `├──` နဲ့ ရေးထားတဲ့ step တွေ)
+- Transcript block တွေ (`User:`/`Claude:` စာသား၊ example workflow)။ ကွင်းထဲက ရှင်းပြချက် (`[User presses Esc+Esc ...]`) နဲ့ UI option နာမည်တွေလည်း အပါအဝင်ပါ
+- English စာရေးပုံကို ပြတဲ့ နမူနာ စာသား (ဥပမာ brand-voice ရဲ့ good/bad နမူနာ)။ Heading နဲ့ ရှင်းပြချက်ကိုတော့ ပြန်ပါ
+- Code fence ထဲက Markdown template တွေ။ Fence ပြင်ပက template တွေကိုတော့ placeholder အပါအဝင် အပြည့်ပြန်ပါ
+- Agent output ပုံစံထဲက bold field label (`**Severity**`၊ `**Location**` စတာတွေ)။ နောက်က ရှင်းပြချက်ကိုပဲ ပြန်ပါ
+- နည်းပညာ နာမည်တွေ: code smell နဲ့ refactoring နည်း (Long Method၊ Extract Method)၊ severity (Low/Medium/High/Critical)၊ ADR status တန်ဖိုး၊ "Phase N"၊ heading ထဲက နည်းပညာ ခေါင်းစဉ် (Database Migration၊ Performance Optimization)
 
 ```bash
 # ✅ comment ကိုပဲ ပြန်ပါ

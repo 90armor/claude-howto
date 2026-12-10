@@ -221,12 +221,12 @@ Claude Code က checkpoint တွေကို အလိုအလျောက် 
 နည်းလမ်းအများအပြားကို စမ်းကြည့်တဲ့အခါ:
 
 ```
-1. ကနဦး implementation နဲ့ စပါ → Checkpoint A
-2. Approach 1 ကို စမ်းပါ → Checkpoint B
-3. Checkpoint A ဆီ rewind လုပ်ပါ
-4. Approach 2 ကို စမ်းပါ → Checkpoint C
-5. B နဲ့ C ရဲ့ ရလဒ်တွေကို နှိုင်းယှဉ်ပါ
-6. အကောင်းဆုံး approach ကို ရွေးပြီး ဆက်လုပ်ပါ
+1. Start with initial implementation → Checkpoint A
+2. Try Approach 1 → Checkpoint B
+3. Rewind to Checkpoint A
+4. Try Approach 2 → Checkpoint C
+5. Compare results from B and C
+6. Choose best approach and continue
 ```
 
 <a id="safe-refactoring-pattern"></a>
@@ -236,11 +236,11 @@ Claude Code က checkpoint တွေကို အလိုအလျောက် 
 အရေးကြီးတဲ့ ပြောင်းလဲမှုတွေ လုပ်တဲ့အခါ:
 
 ```
-1. လက်ရှိ state → Checkpoint (auto)
-2. Refactoring စလုပ်ပါ
-3. Test တွေကို run ပါ
-4. Test တွေ pass ရင် → ဆက်လုပ်ပါ
-5. Test တွေ fail ရင် → Rewind လုပ်ပြီး တခြား approach ကို စမ်းပါ
+1. Current state → Checkpoint (auto)
+2. Start refactoring
+3. Run tests
+4. If tests pass → Continue working
+5. If tests fail → Rewind and try different approach
 ```
 
 <a id="best-practices"></a>
